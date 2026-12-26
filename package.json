@@ -24,10 +24,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nils-hoyer/testautomation-getting-started.git"
+    "url": "git+https://github.com/nils-hoyer/playwright-getting-started.git"
   },
   "bugs": {
-    "url": "https://github.com/nils-hoyer/testautomation-getting-started/issues"
+    "url": "https://github.com/nils-hoyer/playwright-getting-started/issues"
   },
-  "homepage": "https://github.com/nils-hoyer/testautomation-getting-started#readme"
+  "homepage": "https://github.com/nils-hoyer/playwright-getting-started#readme"
 }
