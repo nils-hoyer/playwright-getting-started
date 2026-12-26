@@ -25,7 +25,7 @@ Folge dieser Anleitung, um deine Playwright Testumgebung einzurichten:
 
 4. **Dateien herunterladen**
    - Klicke auf den grünen "Code" Button und dann "Download ZIP"
-   - Oder nutze Git: `git clone https://github.com/nils-hoyer/testautomation-getting-started.git`
+   - Oder nutze Git: `git clone https://github.com/nils-hoyer/playwright-getting-started.git`
    
     ![Repository Download](docs/repo-checkout.png)
 
@@ -56,5 +56,11 @@ Folge dieser Anleitung, um deine Playwright Testumgebung einzurichten:
     - Führt die Beispiel-Tests aus und verifiziert dein Setup
 
 Wenn die Tests erfolgreich durchgelaufen sind, bist du bereit für den Kurs!
+
+### Aufgaben und Lösungen
+
+- Die Aufgaben findest du im Ordner `tests` in den Dateien `01_..._aufgaben.spec.js` bis `09_..._aufgaben.spec.js`
+- Schreibe deine Tests direkt unter die jeweilige Aufgabe
+- Die Lösungen liegen im Branch [`advanced`](https://github.com/nils-hoyer/playwright-getting-started/tree/advanced)
 
 Happy Testing! 🎭 🚀
