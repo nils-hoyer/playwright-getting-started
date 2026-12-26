@@ -1,5 +1,8 @@
 import { test, expect } from '@playwright/test';
 
+// Bestellung – Lösungen
+
+// Aufgabe 1
 test('should order products', async ({ page }) => {
   await page.goto('/registration');
   await page.getByRole('textbox', { name: 'E-Mail-Adresse' }).fill('max' + Date.now() + '@mail.de');

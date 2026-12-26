@@ -1,6 +1,20 @@
 import { test, expect } from '@playwright/test';
 
-test('should login successfully', async ({ page }) => {
+// Benutzerkonto – Lösungen
+
+// Aufgabe 1
+test('should have order details', async ({ page }) => {
+  await page.goto('/login');
+  await page.getByTestId('login-email').fill('max@mail.de');
+  await page.getByTestId('login-password').fill('12345');
+  await page.getByTestId('login-button').click();
+  await page.getByTestId('user-menu-button').click();
+  await page.getByTestId('user-menu-orders').click();
+  await expect(page.getByTestId('order-id')).toContainText('4s222405-a469-4333-b3c3-4d322902646e');
+});
+
+// Aufgabe 2
+test('should update user settings', async ({ page }) => {
   await page.goto('/registration');
   await page.getByRole('textbox', { name: 'E-Mail-Adresse' }).fill('max' + Date.now() + '@mail.de');
   await page.getByRole('textbox', { name: 'Passwort', exact: true }).fill('12345');

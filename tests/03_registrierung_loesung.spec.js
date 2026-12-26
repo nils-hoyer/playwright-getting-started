@@ -1,6 +1,9 @@
 import { test, expect } from '@playwright/test';
 
-test('test registration successfully', async ({ page }) => {
+// Registrierung – Lösungen
+
+// Aufgabe 1
+test('registration successfully', async ({ page }) => {
   await page.goto('/');
   await page.getByTestId('login-icon').click();
   await page.getByTestId('auth-tab-registration').click();
@@ -13,7 +16,8 @@ test('test registration successfully', async ({ page }) => {
   await expect(page.getByTestId('user-avatar')).toContainText('me');
 });
 
-test('test registration failed with existing email', async ({ page }) => {
+// Aufgabe 2
+test('registration failed with existing email', async ({ page }) => {
   await page.goto('/registration');
   await page.getByRole('textbox', { name: 'E-Mail-Adresse' }).fill('max@mail.de');
   await page.getByRole('textbox', { name: 'Passwort', exact: true }).fill('12345');
@@ -23,7 +27,8 @@ test('test registration failed with existing email', async ({ page }) => {
   await expect(page.locator('[id="1"]')).toContainText('E-Mail-Adresse bereits vorhanden');
 });
 
-test('test registration failed with empty fields', async ({ page }) => {
+// Aufgabe 3
+test('registration failed with empty fields', async ({ page }) => {
   await page.goto('/registration');
   await page.getByRole('button', { name: 'Konto erstellen' }).click();
   const email = await page.getByRole('textbox', { name: 'E-Mail-Adresse' }).evaluate(element => element.checkValidity());

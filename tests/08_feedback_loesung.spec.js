@@ -1,5 +1,8 @@
 import { test, expect } from '@playwright/test';
 
+// Feedback-Formular – Lösungen
+
+// Aufgabe 1
 test('should send feedback form successfully', async ({ page }) => {
   await page.goto('/');
   await page.getByTestId('footer-feedback-link').click();
@@ -11,7 +14,9 @@ test('should send feedback form successfully', async ({ page }) => {
   await page.getByTestId('email-input').press('Tab');
   await page.getByTestId('phone-input').fill('015120178801');
   await page.getByTestId('country-select').selectOption('DE');
-  await page.getByTestId('order-date-input').fill('2016-03-17');
+  await page.getByTestId('calendar-button').click();
+  await page.getByTestId('prev-month').click();
+  await page.getByTestId('calendar-day-17').click();
   await page.getByTestId('order-reason-select').selectOption('test');
   await page.getByTestId('delivery-satisfaction-range').fill('10');
   await page.getByTestId('product-satisfaction-range').fill('10');
